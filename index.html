@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+    <title>Dennys Suárez | Escritora y Conferencista Sordociega</title>
+    <link rel="icon" type="image/png" href="img/logos/personal.jpeg">
+    <meta name="description" content="Dennys Suárez, escritora y conferencista sordociega. Autora de libros de superación personal, motivación y resiliencia humana.">
+    <meta name="keywords" content="Dennys Suarez, escritora sordociega, conferencista, libros, superacion personal, motivacion, resiliencia">
+    <meta name="author" content="Dennys Suárez">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Nunito:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+
+    <!-- ─── PWA / MOBILE ──────────────────────────────────────────────── -->
+    <meta name="theme-color" content="#5FAD41">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="apple-mobile-web-app-title" content="Dennys Suárez">
+    <link rel="apple-touch-icon" href="img/logos/personal.jpeg">
+    <link rel="manifest" href="manifest.json">
+    <!-- ─────────────────────────────────────────────────────────────── -->
+    <!-- ANTI-FLICKER: Salto directo desde tarjeta animada -->
+    <script>
+        if (window.location.hash === '#landing-screen') {
+            document.documentElement.classList.add('direct-landing');
+        }
+    </script>
+    <style>
+        html.direct-landing #card-screen { display: none !important; }
+        html.direct-landing #landing-screen { opacity: 1 !important; pointer-events: all !important; transform: translateY(0) !important; }
+        html.direct-landing body { overflow: auto !important; }
+    </style>
+<link rel="preload" as="image" href="img/bg/fondo.jpg" fetchpriority="high">
+</head>
+<body>
+    <div class="background-glow">
+        <div class="glow-orb orb-1"></div>
+        <div class="glow-orb orb-2"></div>
+    </div>
+
+    <!-- ─── TARJETA DIGITAL ─────────────────────────────── -->
+                <section id="card-screen">
+        <div class="perspective-container">
+            <div class="business-card" id="my-card">
+                
+                <div class="card-face card-front">
+                    <div class="fut-card-body">
+                        <div class="shimmer-layer"></div>
+                        <div class="card-corner tl"></div>
+                        <div class="card-corner tr"></div>
+                        <div class="card-corner bl"></div>
+                        <div class="card-corner br"></div>
+
+                        <div class="fut-card-inner">
+                            <div class="card-logo-container">
+                                <img src="img/logos/personal.jpeg" alt="Dennys Suárez" class="card-logo" data-cms-img="logo" style="object-fit: cover; object-position: top center; border-radius: 12px;">
+                            </div>
+
+                            <div class="fut-bottom-zone">
+                                <div class="fut-name-banner">
+                                    <h2 data-cms-text="card_name">Dennys Suárez</h2>
+                                </div>
+
+                                <div class="fut-stats-group">
+                                    <p class="card-slogan" data-cms-text="card_slogan">Escritora · Conferencista · Sordociega</p>
+                                    <div class="fut-divider"></div>
+                                    <div class="card-socials">
+                                        <a href="https://wa.me/593969046594?text=Hola%20Dennys!" target="_blank" class="social-btn" aria-label="whatsapp"><i class="fab fa-whatsapp"></i></a>
+                                    </div>
+                                    <button class="btn-flip" id="btn-flip-info">
+                                        <span>Más Información</span>
+                                        <i class="fas fa-rotate-right"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="bottom-rating-circle">DS</div>
+                </div>
+                
+                <div class="card-face card-back">
+                    <div class="fut-card-body">
+                        <div class="card-corner tl"></div>
+                        <div class="card-corner tr"></div>
+                        <div class="card-corner bl"></div>
+                        <div class="card-corner br"></div>
+                    </div>
+                </div>
+                
+            </div>
+        </div>
+    </section>
+
+    <!-- ─── SITIO WEB ──────────────────────────────────────────────────── -->
+    <main id="landing-screen">
+        <div class="sl-particles" id="sl-particles"></div>
+        <button id="btn-floating-card" class="btn-floating-card"><i class="far fa-address-card"></i><span>Contacto</span></button>
+
+        <nav class="sl-navbar" id="sl-navbar">
+            <div class="sl-nav-logo">
+                <img src="img/logos/personal.jpeg" alt="Logo" class="sl-logo-img" data-cms-img="logo" style="border-radius:50%;">
+                <span style="font-family: 'Cormorant Garamond', serif; font-size: 22px; font-style: italic;">Dennys Suárez</span>
+            </div>
+            <ul class="sl-nav-links" id="nav-links">
+                <li><a href="#historia">Mi Historia</a></li>
+                <li><a href="#libros">Mis Libros</a></li>
+                <li><a href="#conferencias">Conferencias</a></li>
+                <li><a href="https://wa.me/593969046594?text=Hola%20Dennys!%20Deseo%20contactarte." target="_blank" class="sl-nav-cta"><i class="fas fa-paper-plane"></i> Escribir</a></li>
+            </ul>
+            <div class="menu-toggle" id="menu-toggle"><i class="fas fa-bars"></i></div>
+        </nav>
+
+        <header class="sl-hero" id="hero">
+            <div class="sl-container sl-hero-container">
+                <div class="sl-hero-content">
+                    <div class="sl-system-notification">
+                        <div class="sl-sys-icon"><i class="fas fa-award"></i></div>
+                        <div class="sl-sys-text">
+                            <span class="sl-sys-title">UN EJEMPLO DE VIDA</span>
+                            <span class="sl-sys-desc">Autora publicada y conferencista internacional</span>
+                        </div>
+                    </div>
+                    <h1 class="sl-hero-title" data-cms-text="hero_title">Cuando el mundo se apaga, nace la <span class="sl-glow-text">verdadera luz.</span></h1>
+                    <p class="sl-hero-desc" data-cms-text="hero_desc">Soy Dennys Suárez. Autora sordociega que usa las letras y la voz de su corazón para demostrar que las barreras no detienen a quien elige seguir. Mis libros y conferencias han transformado miles de vidas.</p>
+                    <div class="sl-hero-actions">
+                        <a href="#libros" class="sl-btn-primary clip-btn"><span>Mis Publicaciones</span></a>
+                        <a href="https://wa.me/593969046594?text=Hola%20Dennys!%20Me%20gustar%C3%ADa%20invitarte%20como%20conferencista." target="_blank" class="sl-btn-secondary clip-btn"><span>Contratar como Conferencista</span></a>
+                    </div>
+                    <div class="sl-hero-stats glass-panel">
+                        <div class="sl-stat"><span class="sl-stat-num">3</span><span class="sl-stat-label">Libros Publicados</span></div>
+                        <div class="sl-stat-sep"></div>
+                        <div class="sl-stat"><span class="sl-stat-num">5K+</span><span class="sl-stat-label">Vidas Tocadas</span></div>
+                    </div>
+                </div>
+                <div class="sl-hero-visual">
+                    <div class="sl-team-visual">
+                        <div class="sl-team-glow"></div>
+                        <img src="img/hero/EQUIPO.png" alt="Dennys Suárez" class="sl-team-img" style="border-radius: 50% 50% 0 0; border: 3px solid var(--sl-purple); box-shadow: 0 20px 50px var(--sl-violet-glow);">
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <!-- HISTORIA -->
+        <section id="historia" class="sl-section">
+            <div class="sl-container">
+                <div class="sl-section-header">
+                    <div class="sl-system-tag">CONÓCEME</div>
+                    <h2>Mi Vida Más Allá del <span class="sl-glow-text">Silencio</span></h2>
+                    <p>Soy Dennys Suárez, y he transformado mis cicatrices en letras para demostrar que los límites solo existen en la mente.</p>
+                </div>
+                <div class="sl-about-grid">
+                    <div class="sl-skill-card glass-panel clip-corner">
+                        <div class="sl-skill-icon"><i class="fas fa-eye-slash"></i></div>
+                        <div class="sl-skill-info">
+                            <div class="sl-skill-name">La Sordoceguera</div>
+                            <p>Perder la vista y la audición no apagó mi mundo, me enseñó a habitarlo de otra manera. Aprendí a "ver" con el corazón y a escuchar a través del tacto y la empatía.</p>
+                        </div>
+                    </div>
+                    <div class="sl-skill-card glass-panel clip-corner">
+                        <div class="sl-skill-icon"><i class="fas fa-book-reader"></i></div>
+                        <div class="sl-skill-info">
+                            <div class="sl-skill-name">Mi Pasión por Escribir</div>
+                            <p>El Braille y el teclado se convirtieron en mis alas. A través de la escritura logré plasmar mis lágrimas, mis victorias y mi amor por la vida, convirtiendo mi dolor en un faro para otros.</p>
+                        </div>
+                    </div>
+                    <div class="sl-skill-card glass-panel clip-corner">
+                        <div class="sl-skill-icon"><i class="fas fa-heart"></i></div>
+                        <div class="sl-skill-info">
+                            <div class="sl-skill-name">El Poder de la Familia</div>
+                            <p>Mi madre ha sido mi luz constante y mi hija es mi mayor triunfo. Descubrí que el amor incondicional es el único escudo capaz de absorber los golpes de la vida.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- LIBROS -->
+        <section id="libros" class="sl-section" style="background: var(--sl-dark2);">
+            <div class="sl-container">
+                <div class="sl-section-header">
+                    <div class="sl-system-tag">MI LIBRO AUTOBIOGRÁFICO</div>
+                    <h2>Ojitos <span class="sl-glow-text">Verdes</span></h2>
+                    <p>Una historia real de lucha, lágrimas que sanan y un amor incondicional que venció a la oscuridad.</p>
+                </div>
+                <div class="sl-book-showcase" style="display: flex; flex-wrap: wrap; gap: 40px; align-items: center; justify-content: center; margin-top: 40px;">
+                    <div class="book-cover" style="flex: 1; min-width: 280px; max-width: 350px; border-radius: 12px; overflow: hidden; box-shadow: 0 20px 50px rgba(0,0,0,0.5);">
+                        <img src="img/catalogo/ojitos_verdes_portada.jpg" alt="Portada de Ojitos Verdes" style="width: 100%; height: auto; display: block;" data-cms-img="portada_libro">
+                    </div>
+                    <div class="book-details" style="flex: 2; min-width: 300px;">
+                        <h3 style="font-size: 28px; margin-bottom: 15px; font-family: 'Cormorant Garamond', serif; font-style: italic;">Descubre el poder de la resiliencia</h3>
+                        <p style="color: var(--sl-text-dim); margin-bottom: 15px; font-size: 16px;">Károl nació a las 21 semanas de gestación. Su vida fue un milagro desde el primer latido. Sin embargo, el mundo que la recibió estaba lleno de obstáculos: la pérdida de su visión y audición, el maltrato en la infancia, y la crueldad escolar disfrazada de ignorancia.</p>
+                        <p style="color: var(--sl-text-dim); margin-bottom: 25px; font-size: 16px;"><strong>"Ojitos Verdes"</strong> no es solo un libro, es un testimonio vivo de que la discapacidad no reside en el cuerpo, sino en el corazón de quienes no tienen empatía. Es un viaje hacia la luz cuando la vista se apaga por completo, impulsado por el amor inquebrantable de una madre y la fortaleza de una guerrera que nunca se rindió.</p>
+                        
+                        <div class="book-actions" style="display: flex; gap: 15px; flex-wrap: wrap;">
+                            <a href="https://www.amazon.com/dp/B0GY5X25TK" target="_blank" class="sl-btn-primary clip-btn" style="background: #FF9900; color: #111; border-color: #FF9900;">
+                                <i class="fab fa-amazon" style="font-size: 20px;"></i> <span>Comprar en Amazon</span>
+                            </a>
+                            <a href="https://wa.me/593969046594?text=Hola%20Dennys!%20Quiero%20adquirir%20la%20copia%20f%C3%ADsica%20de%20tu%20libro%20Ojitos%20Verdes." target="_blank" class="sl-btn-secondary clip-btn" style="border-color: #25D366; color: #25D366;">
+                                <i class="fab fa-whatsapp" style="font-size: 20px;"></i> <span>Pedir copia física</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA -->
+        <section class="sl-section">
+            <div class="sl-container">
+                <div class="sl-cta-box glass-panel" style="text-align: center; padding: 60px 40px; border-top: 4px solid var(--sl-purple);">
+                    <div class="sl-system-tag">ESCRIBAMOS JUNTOS</div>
+                    <h2>Tu historia también <span class="sl-glow-text">merece ser contada</span></h2>
+                    <p style="margin-top: 15px; color: var(--sl-text-dim);">¿Te inspiró el libro "Ojitos Verdes"? ¿Quieres invitarme a dar una conferencia para compartir mi mensaje de fortaleza? Conéctate conmigo directamente.</p>
+                    <div class="sl-cta-actions" style="margin-top: 30px; display: flex; gap: 15px; justify-content: center; flex-wrap: wrap;">
+                        <a href="https://wa.me/593969046594?text=Hola%20Dennys!%20Me%20conmovi%C3%B3%20tu%20historia%20y%20quiero%20contactarte." target="_blank" class="sl-btn-primary clip-btn sl-btn-lg"><i class="fab fa-whatsapp"></i><span>Escríbeme por WhatsApp</span></a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FOOTER -->
+        <footer class="sl-footer">
+            <div class="sl-container">
+                <div class="sl-footer-grid">
+                    <div class="sl-footer-brand">
+                        <h3 style="font-family: 'Cormorant Garamond', serif; font-size: 28px; font-style: italic;">Dennys Suárez</h3>
+                        <p>Escritora, conferencista y activista sordociega. Creyente de que el silencio más profundo tiene el mensaje más poderoso.</p>
+                        <div class="sl-footer-socials">
+                            <a href="https://wa.me/593969046594?text=Hola%20Dennys!" target="_blank"><i class="fab fa-whatsapp"></i></a>
+                        </div>
+                    </div>
+                    <div class="sl-footer-contact">
+                        <h4>Contacto</h4>
+                        <ul>
+                            <li><i class="fab fa-whatsapp"></i> 0969 046 594</li>
+                            <li><i class="fas fa-globe"></i> Ecuador – disponible virtualmente a nivel mundial</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="sl-footer-bottom"><p>&copy; 2026 Dennys Suárez. Todos los derechos reservados.</p></div>
+            </div>
+        </footer>
+    </main>
+    <script src="script.js"></script>
+    <script src="../nexus-cms.js"></script>
+
+    <script>
+        if ('serviceWorker' in navigator) {
+            window.addEventListener('load', () => {
+                navigator.serviceWorker.register('./sw.js')
+                    .then(() => console.log('✅ SW registrado'))
+                    .catch(e => console.warn('SW error:', e));
+            });
+        }
+    </script>
+    <!-- NEXUS FORM CONFIG: DennysSuarez -->
+    <script>
+    window.NEXUS_FORM_CONFIG = {
+    "titulo": "Contacto y Consultas",
+    "subtitulo": "Cuéntanos cómo podemos ayudarte.",
+    "boton": "Enviar Mensaje",
+    "preguntas": [
+        {
+            "label": "Nombre completo",
+            "tipo": "text",
+            "emoji": "👤",
+            "required": true
+        },
+        {
+            "label": "Teléfono",
+            "tipo": "tel",
+            "emoji": "📞",
+            "required": true
+        },
+        {
+            "label": "Motivo de contacto",
+            "tipo": "radio",
+            "emoji": "📝",
+            "opciones": [
+                "Charla / Conferencia",
+                "Libro / Publicación",
+                "Entrevista",
+                "Otro"
+            ]
+        },
+        {
+            "label": "Tu mensaje",
+            "tipo": "textarea",
+            "emoji": "💬"
+        }
+    ],
+    "negocio": "DennysSuarez"
+};
+    window.NEXUS_FORM_CONFIG.whatsapp = "593969046594";
+    window.NEXUS_FORM_CONFIG.calendly = ""; // Placeholder: NexusBuilder reemplazará esto
+    window.NEXUS_FORM_CONFIG.webhook = ""; // Placeholder: Make.com webhook del cliente
+    </script>
+    <script src="../formulario.js"></script>
+</body>
+</html>
+
+
+
+
+
+
+
+
+
